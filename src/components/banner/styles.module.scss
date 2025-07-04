@@ -1,0 +1,119 @@
+@import '~scss/colors';
+@import '~scss/mixins';
+@import '~scss/variable';
+
+.banner {
+    @include flex(space-around, center, row);
+    height: 70vh;
+    background-color: $primary;
+
+
+    .bannerLogo {
+        height: 100%;
+
+        .logo {
+            height: 100%;
+            width: auto;
+            object-fit: contain;
+        }
+    }
+
+
+    .bannerInfo {
+        @include flex(center, center, column);
+        width: 50%;
+
+        .planes {
+            text-align: center;
+            color: $white;
+            text-shadow: 2px 2px rgba(0, 0, 0, 0.30);
+
+            h4 {
+                margin: 30px;
+                font-size: 35px;
+            }
+
+            h5 {
+                margin: 30px;
+                font-size: 25px;
+            }
+        }
+
+
+        .velocidadContainer {
+            @include flex(center, center);
+            height: 3rem;
+            font-size: 25px;
+            font-weight: bold;
+            color: white;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .velocidadFlash {
+            display: inline-block;
+            padding: 0 20px;
+
+            transition: all 0.3s ease;
+            will-change: transform, opacity;
+        }
+
+
+    }
+
+    .botones {
+        @include flex(center, center, row);
+        width: 100%;
+        gap: 10px;
+
+        .boton1 {
+            background-color: $buttonPrimary;
+            color: $white;
+            border: none;
+            border-radius: 10px;
+            height: 50px;
+            font-size: 16px;
+            width: 170px;
+            cursor: pointer;
+            transition: background-color 0.5s ease, color 0.5s ease;
+
+            &:hover {
+                background-color: darken($buttonPrimary, 10%);
+
+
+            }
+
+            &:active {
+                background-color: lighten($buttonPrimary, 5%);
+                border: 2px solid $buttonPrimary;
+                transform: translateY(4px);
+            }
+
+        }
+
+        .boton2 {
+            background-color: $white;
+            color: $buttonPrimary;
+            border: 2px solid $buttonPrimary;
+            border-radius: 10px;
+            height: 50px;
+            font-size: 16px;
+            width: 170px;
+            cursor: pointer;
+            transition: background-color 0.5s ease, color 0.5s ease;
+
+            &:hover {
+                background-color: lighten($buttonPrimary, 30%);
+                color: $white;
+            }
+
+            &:active {
+                background-color: lighten($buttonPrimary, 5%);
+
+                transform: translateY(4px);
+            }
+
+        }
+    }
+}

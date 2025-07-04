@@ -1,0 +1,91 @@
+@import '~scss/colors';
+@import '~scss/mixins';
+@import '~scss/variable';
+
+.container {
+    @include flex(center, center, column);
+    text-align: center;
+
+    .title {
+        h2 {
+            font-size: 40px;
+            font-weight: bolder;
+            margin-bottom: 0;
+        }
+
+        h3 {
+            margin: 0;
+            font-size: 25px;
+            font-weight: bolder;
+        }
+    }
+
+    .cardSector {
+        @include flex(space-between, center, row);
+        gap: 30px;
+        margin: 30px 10px;
+
+
+
+        .cards {
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: -2px 0px 10px -2px rgba(0, 0, 0, 0.68);
+            width: 300px;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+            &:hover {
+                transform: translateY(-5px) scale(1.02);
+            }
+
+
+            .img {
+                height: 80px;
+                width: auto;
+            }
+
+            h4 {
+                color: $buttonPrimary;
+            }
+
+            p {
+                font-size: 15px;
+            }
+        }
+
+    }
+
+    .videoAnimacion {
+        width: 100%;
+        max-width: 700px;
+        border-radius: 12px;
+        margin-top: 2rem;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .boton1 {
+        background-color: $buttonPrimary;
+        color: $white;
+        border: none;
+        border-radius: 10px;
+        height: 50px;
+        font-size: 16px;
+        width: 200px;
+        cursor: pointer;
+        transition: background-color 0.5s ease, color 0.5s ease;
+
+        &:hover {
+            background-color: darken($buttonPrimary, 10%);
+
+
+        }
+
+        &:active {
+            background-color: lighten($buttonPrimary, 5%);
+            border: 2px solid $buttonPrimary;
+            transform: translateY(4px);
+        }
+
+    }
+}
