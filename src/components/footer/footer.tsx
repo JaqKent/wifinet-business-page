@@ -22,7 +22,7 @@ function Footer() {
           <h2>Wifinet</h2>{' '}
           <p>
             Wifinet es una empresa proveedora de internet por banda ancha y
-            servicios informaticos
+            servicios informaticos.
           </p>
         </div>{' '}
         <div className={styles.nav}>
