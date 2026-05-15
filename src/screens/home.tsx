@@ -1,9 +1,10 @@
+/* eslint-disable import/extensions */
 import React from 'react';
 
-import Banner from '~components/banner/banner';
-import Services from '~components/ourService/services';
+import Banner from '~components/banner/banner.tsx';
+import Services from '~components/ourService/services.tsx';
 
-function home() {
+function Home() {
   return (
     <div>
       <Banner />
@@ -12,4 +13,4 @@ function home() {
   );
 }
 
-export default home;
+export default Home;

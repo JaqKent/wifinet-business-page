@@ -7,7 +7,7 @@ import wifi from '~assets/wifi.svg';
 
 import styles from './styles.module.scss';
 
-function services() {
+function Services() {
   const navigate = useNavigate();
 
   const handleContact = () => {
@@ -82,4 +82,4 @@ function services() {
   );
 }
 
-export default services;
+export default Services;

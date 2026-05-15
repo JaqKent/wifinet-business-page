@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 
 import styles from './styles.module.scss';
 
-function footer() {
+function Footer() {
   const navigate = useNavigate();
 
   const handleContact = () => {
@@ -53,4 +53,4 @@ function footer() {
   );
 }
 
-export default footer;
+export default Footer;

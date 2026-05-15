@@ -1,10 +1,12 @@
+/* eslint-disable jsx-a11y/click-events-have-key-events */
+/* eslint-disable jsx-a11y/no-static-element-interactions */
 import { useNavigate } from 'react-router-dom';
 
 import logo from '~assets/logoUniColor.png';
 
 import styles from './styles.module.scss';
 
-function navBar() {
+function NavBar() {
   const navigate = useNavigate();
 
   const handleContact = () => {
@@ -33,4 +35,4 @@ function navBar() {
   );
 }
 
-export default navBar;
+export default NavBar;
